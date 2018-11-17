@@ -1,6 +1,7 @@
-Welcome to the KSoft4J wiki!
+## KSoft4J
+Java wrapper for the KSoft API
 
-#### Examples:
+## Examples:
 
 **Getting a random meme**:
 
